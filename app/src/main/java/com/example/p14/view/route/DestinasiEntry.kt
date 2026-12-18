@@ -1,4 +1,5 @@
-import com.example.p14.view.route.DestinasiNavigasi
+package com.example.p14.view.route
+
 import com.example.p14.R
 
 object DestinasiEntry : DestinasiNavigasi {

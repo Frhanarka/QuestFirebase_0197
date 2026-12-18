@@ -1,5 +1,7 @@
 package com.example.p14.repositori
 
+import FirebaseRepositorySiswa
+import RepositorySiswa
 import android.app.Application
 
 interface ContainerApp {

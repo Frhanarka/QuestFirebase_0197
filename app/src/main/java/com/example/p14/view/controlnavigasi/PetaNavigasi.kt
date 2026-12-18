@@ -1,6 +1,6 @@
 package com.example.p14.view.controlNavigasi
 
-import HomeScreen
+import com.example.p14.view.HomeScreen
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
@@ -9,7 +9,8 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.myfirebase.view.EntrySiswaScreen
+import com.example.p14.view.EntrySiswaScreen
+import com.example.p14.view.route.DestinasiEntry
 
 @Composable
 fun DataSiswaApp(navController: NavHostController = rememberNavController(), modifier: Modifier) {
